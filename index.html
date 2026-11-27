@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushi Pandey | Software Engineer, Full Stack Developer &amp; AI Automation Engineer</title>
+    <meta name="description" content="Portfolio of Khushi Pandey — Software Engineer, Full Stack Developer, and AI & Automation Engineer specializing in Python, Flask, MySQL, REST APIs, n8n workflow automation, and modern deployment.">
+    <meta name="keywords" content="Khushi Pandey, Software Engineer, Full Stack Developer, Python Developer, AI Automation Engineer, Flask, FastAPI, MySQL, n8n, StayRoot, Portfolio">
+    <meta name="author" content="Khushi Pandey">
+    <link rel="canonical" href="https://khushipandey-portfolio.vercel.app/">
+
+    <!-- Open Graph / Social Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://khushipandey-portfolio.vercel.app/">
+    <meta property="og:title" content="Khushi Pandey | Software Engineer | Full Stack Developer | AI & Automation Engineer">
+    <meta property="og:description" content="Building scalable web applications, intelligent AI-powered automation systems, and reliable backend solutions using Python, Flask, MySQL, REST APIs, and n8n.">
+    <meta property="og:image" content="https://khushipandey-portfolio.vercel.app/assets/profile/profile.jpg">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Khushi Pandey | Software Engineer & Full Stack Developer">
+    <meta name="twitter:description" content="Software Engineer, Full Stack Developer, and AI & Automation Engineer specializing in Python, Flask, MySQL, REST APIs, and n8n.">
+    <meta name="twitter:image" content="https://khushipandey-portfolio.vercel.app/assets/profile/profile.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader">
+            <div class="glow-circle"></div>
+            <div class="loader-text">INITIALIZING...</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" aria-hidden="true"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Background Grid & Particles -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div id="particles-js" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" aria-label="Primary Navigation">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            <div class="mobile-nav-actions">
+                <button id="mobile-theme-toggle" class="theme-btn mobile-theme-btn" type="button" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#highlights" class="mobile-link">Highlights</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#certifications" class="mobile-link">Certifications</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="status-dot"></span>
+                    <span>Open to Software Engineering &amp; Full Stack Opportunities</span>
+                </div>
+                <h1 class="hero-title">Hi, I'm <span class="gradient-text">Khushi Pandey</span></h1>
+                <h2 class="hero-role-title">Software Engineer | Full Stack Developer | AI &amp; Automation Engineer</h2>
+                <p class="hero-subtitle">Focused on <span class="typing"></span></p>
+                <p class="hero-desc">
+                    Building scalable web applications, intelligent AI-powered automation systems, and reliable backend solutions. I specialize in Python development, full-stack engineering, database management, REST API integration, and modern deployment technologies.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-layer-group"></i> View My Projects
+                    </a>
+                    <a href="assets/resume/Khushi_Pandey_Resume.pdf?v=20261127" download="Khushi_Pandey_Resume.pdf" class="btn secondary-btn" id="download-resume-btn">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/pandey23khushi" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub" aria-label="GitHub Profile">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/khushi-pandey-dev/" target="_blank" rel="noopener noreferrer" class="social-icon linkedin" title="LinkedIn" aria-label="LinkedIn Profile">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:pandeykhushi1231@gmail.com" class="social-icon email" title="Email Khushi Pandey" aria-label="Send Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="profile-container">
+                    <div class="profile-glow"></div>
+                    <div class="rotating-glow-ring"></div>
+                    <div class="gradient-border-ring"></div>
+
+                    <img src="assets/profile/profile.jpg"
+                         alt="Khushi Pandey - Software Engineer and Full Stack Developer"
+                         class="profile-img"
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80';">
+
+                    <div class="img-particles" aria-hidden="true">
+                        <span class="p-dot p-dot-1"></span>
+                        <span class="p-dot p-dot-2"></span>
+                        <span class="p-dot p-dot-3"></span>
+                    </div>
+
+                    <div class="floating-icon icon-1" title="Python"><i class="fab fa-python"></i></div>
+                    <div class="floating-icon icon-2" title="AWS Cloud"><i class="fab fa-aws"></i></div>
+                    <div class="floating-icon icon-3" title="AI & Automation"><i class="fas fa-robot"></i></div>
+                    <div class="floating-icon icon-4" title="Databases"><i class="fas fa-database"></i></div>
+                    <div class="floating-icon icon-5" title="GitHub"><i class="fab fa-github"></i></div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card glass-panel">
+                    <div class="about-icon"><i class="fas fa-terminal"></i></div>
+                    <h3>Engineering Profile</h3>
+                    <p>I am a Software Engineer and Full Stack Developer with a Bachelor of Computer Applications (BCA) from CIMAGE Group of Institutions, Patna.</p>
+                    <p>I have practical experience in developing full-stack web applications, backend systems, database-driven platforms, REST APIs, and AI-powered automation workflows.</p>
+                    <p>My technical expertise includes Python, Flask, JavaScript, PHP, MySQL, REST API integration, Git, Docker fundamentals, Linux, and workflow automation using n8n.</p>
+                    <p>I enjoy solving real-world engineering problems, developing practical applications, integrating intelligent automation, and continuously exploring modern software technologies.</p>
+                    <p>My professional journey includes software development experience at Spacion Business Centre and Full Stack Development experience at Sikati Enterprises.</p>
+                    <p>I believe in writing maintainable code, building practical solutions, and continuously improving my engineering skills.</p>
+
+                    <div class="about-highlights-pills" id="about-highlights-pills"></div>
+                </div>
+
+                <div class="about-stats" id="about-stats"></div>
+            </div>
+
+            <div class="education-timeline glass-panel mt-4" id="education">
+                <h3 class="timeline-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                <div class="timeline-container" id="education-timeline-list"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Highlights Section -->
+    <section id="highlights" class="section highlights-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Professional <span class="gradient-text">Highlights</span></h2>
+                <p class="section-subtitle">Verified milestones across full-stack delivery, AI automation, and computer applications.</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="highlights-grid" id="highlights-grid"></div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">Structured overview of practical engineering skills, foundational knowledge, and active learning areas.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skills-legend">
+                <span class="legend-item"><span class="legend-dot practical"></span> Practical Experience</span>
+                <span class="legend-item"><span class="legend-dot fundamentals"></span> Fundamentals</span>
+                <span class="legend-item"><span class="legend-dot learning"></span> Currently Learning</span>
+            </div>
+
+            <div class="skills-grid" id="skills-grid"></div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Professional <span class="gradient-text">Experience</span></h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="experience-container glass-panel">
+                <div class="exp-timeline" id="experience-timeline"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">All <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Production web applications, AI automation pipelines, business software, and ongoing product architecture.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+                <button type="button" class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button type="button" class="filter-btn" data-filter="ai">AI &amp; Automation</button>
+                <button type="button" class="filter-btn" data-filter="web">Web Development</button>
+                <button type="button" class="filter-btn" data-filter="business">CRM &amp; SaaS</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid"></div>
+
+            <!-- Earlier & Academic Engineering Work (kept distinct from All Projects to avoid duplication) -->
+            <div class="earlier-projects-wrapper glass-panel">
+                <div class="earlier-header">
+                    <div>
+                        <span class="earlier-kicker">Academic &amp; Foundational Engineering</span>
+                        <h3>Earlier Development &amp; Voice AI Systems</h3>
+                    </div>
+                </div>
+                <div class="earlier-projects-grid" id="earlier-projects-grid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Training Section -->
+    <section id="certifications" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Certifications &amp; <span class="gradient-text">Professional Training</span></h2>
+                <p class="section-subtitle">Verified trainings, workshops, recognitions, and learning credentials accurately labeled by type.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="filter-bar" id="cert-filters" role="tablist" aria-label="Filter credentials by category"></div>
+            <div class="certs-grid" id="certs-grid"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <p class="section-subtitle">Open to Software Engineering roles, Full Stack projects, AI automation consulting, and technical collaborations.</p>
+                <div class="animated-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info glass-panel premium-glow">
+                    <h3 class="contact-heading">Let's Talk</h3>
+                    <p class="contact-desc">Passionate about full-stack engineering, Python backend systems, and AI-powered workflow automation. Reach out for full-time opportunities, freelance builds, or engineering collaboration.</p>
+
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon glowing-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Hyderabad, Telangana, India</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon glowing-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:pandeykhushi1231@gmail.com" class="contact-email-link">pandeykhushi1231@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon glowing-icon"><i class="fas fa-bolt"></i></div>
+                            <div>
+                                <h4>Response Time</h4>
+                                <p>Usually replies within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials premium-socials">
+                        <a href="https://www.linkedin.com/in/khushi-pandey-dev/" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/pandey23khushi" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:pandeykhushi1231@gmail.com" class="social-btn" title="Email" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-container glass-panel premium-glow">
+                    <div class="form-header">
+                        <h3>Send Me a Message</h3>
+                        <p>Fill out the form below and I'll get back to you as soon as possible.</p>
+                    </div>
+
+                    <form id="premium-contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group glass-input-wrapper">
+                                <input type="text" name="name" id="name" placeholder="Your Name" required class="glass-input" aria-label="Your Name">
+                                <div class="input-glow"></div>
+                            </div>
+                            <div class="form-group glass-input-wrapper">
+                                <input type="email" name="email" id="email" placeholder="Your Email" required class="glass-input" aria-label="Your Email">
+                                <div class="input-glow"></div>
+                            </div>
+                        </div>
+                        <div class="form-group glass-input-wrapper">
+                            <input type="text" name="subject" id="subject" placeholder="Subject" required class="glass-input" aria-label="Subject">
+                            <div class="input-glow"></div>
+                        </div>
+                        <div class="form-group glass-input-wrapper">
+                            <textarea name="message" id="message" rows="5" placeholder="Your Message" required class="glass-input" aria-label="Your Message"></textarea>
+                            <div class="input-glow"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-large btn-submit-glow">
+                            <span class="btn-text">Send Message</span>
+                            <i class="fas fa-paper-plane send-icon"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Popup -->
+        <div id="success-popup" class="success-popup" role="dialog" aria-modal="true" aria-labelledby="success-popup-title">
+            <div class="popup-content glass-panel">
+                <div class="success-icon-wrapper">
+                    <i class="fas fa-check-circle popup-icon"></i>
+                </div>
+                <h3 id="success-popup-title">Message sent successfully</h3>
+                <p>Thank you for reaching out! I'll get back to you soon.</p>
+                <button id="close-popup" type="button" class="btn btn-primary btn-sm">Awesome</button>
+            </div>
+        </div>
+
+        <!-- Loading Overlay -->
+        <div id="form-loading" class="form-loading" aria-hidden="true">
+            <div class="loader-spinner"></div>
+            <p>Transmitting message...</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="section-container footer-container">
+            <div class="footer-brand">
+                <p class="footer-name">Khushi Pandey</p>
+                <p class="footer-role">Software Engineer | Full Stack Developer | AI &amp; Automation Engineer</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 Khushi Pandey. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Reusable Detail Modal (Projects & Certifications) -->
+    <div id="detail-modal" class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-dialog glass-panel">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

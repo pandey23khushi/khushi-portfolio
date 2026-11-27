@@ -1,0 +1,17 @@
+{
+  "headers": [
+    {
+      "source": "/assets/resume/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Khushi_Pandey_Resume.pdf\""
+        }
+      ]
+    }
+  ]
+}
